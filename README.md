@@ -26,7 +26,7 @@
           <li>🌱 <strong>Currently learning:</strong> Django </li>
           <li>💬 <strong>Ask me about:</strong> Python, Flask, Git, PostgreSQL</li>
           <li>📧 <strong>Contact me:</strong> <a href="mailto:khamidkhanovv7@gmail.com">khamidkhanovv7@gmail.com</a></li>
-          <li>🌐 <strong>My personal website:</strong> <a href="https://khamidkhanov.vercel.app/" target="_blank">khamidkhanov.vercel.app</a></li>
+          <li>🌐 <strong>My personal website:</strong> <a href="https://khamidkhanov.vercel.app/" target="_blank">[khamidkhanov.vercel.app](https://portfolio-peach-mu-rsjirozwsg.vercel.app/)</a></li>
           <li>⚡ <strong>Fun fact:</strong> I love building unique command-based terminal apps.</li>
         </ul>
       </td>
